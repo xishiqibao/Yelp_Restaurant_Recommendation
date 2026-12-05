@@ -1,0 +1,79 @@
+feature_name,feature_group,description,data_type,train_missing_count,train_missing_pct,test_missing_count,test_missing_pct
+takeout,Restaurant Attributes,"RestaurantsTakeOut: 1 = True, 0 = False, NaN = Unknown",float64,6885,4.4735,2441,6.8099
+accepts_credit_cards,Restaurant Attributes,"BusinessAcceptsCreditCards: 1 = True, 0 = False, NaN = Unknown",float64,830,0.5393,1958,5.4624
+delivery,Restaurant Attributes,"RestaurantsDelivery: 1 = True, 0 = False, NaN = Unknown",float64,13488,8.7637,4188,11.6836
+reservations,Restaurant Attributes,"RestaurantsReservations: 1 = True, 0 = False, NaN = Unknown",float64,6778,4.404,4243,11.8371
+outdoor_seating,Restaurant Attributes,"OutdoorSeating: 1 = True, 0 = False, NaN = Unknown",float64,13276,8.626,6350,17.7152
+good_for_groups,Restaurant Attributes,"RestaurantsGoodForGroups: 1 = True, 0 = False, NaN = Unknown",float64,5630,3.6581,6233,17.3888
+has_tv,Restaurant Attributes,"HasTV: 1 = True, 0 = False, NaN = Unknown",float64,7196,4.6756,3301,9.2091
+good_for_kids,Restaurant Attributes,"GoodForKids: 1 = True, 0 = False, NaN = Unknown",float64,5108,3.3189,8721,24.3298
+price_level,Restaurant Attributes,Restaurant price level from 1 to 4,float64,1370,0.8901,4733,13.2041
+price_missing,Restaurant Attributes,"1 if restaurant price is missing, otherwise 0",int64,0,0.0,0,0.0
+alcohol_beer_and_wine,Restaurant Attributes,One-hot encoded restaurant attribute: alcohol_beer_and_wine,int64,0,0.0,0,0.0
+alcohol_full_bar,Restaurant Attributes,One-hot encoded restaurant attribute: alcohol_full_bar,int64,0,0.0,0,0.0
+alcohol_none,Restaurant Attributes,One-hot encoded restaurant attribute: alcohol_none,int64,0,0.0,0,0.0
+alcohol_unknown,Restaurant Attributes,One-hot encoded restaurant attribute: alcohol_unknown,int64,0,0.0,0,0.0
+attire_casual,Restaurant Attributes,One-hot encoded restaurant attribute: attire_casual,int64,0,0.0,0,0.0
+attire_dressy,Restaurant Attributes,One-hot encoded restaurant attribute: attire_dressy,int64,0,0.0,0,0.0
+attire_formal,Restaurant Attributes,One-hot encoded restaurant attribute: attire_formal,int64,0,0.0,0,0.0
+attire_unknown,Restaurant Attributes,One-hot encoded restaurant attribute: attire_unknown,int64,0,0.0,0,0.0
+wifi_free,Restaurant Attributes,One-hot encoded restaurant attribute: wifi_free,int64,0,0.0,0,0.0
+wifi_no,Restaurant Attributes,One-hot encoded restaurant attribute: wifi_no,int64,0,0.0,0,0.0
+wifi_paid,Restaurant Attributes,One-hot encoded restaurant attribute: wifi_paid,int64,0,0.0,0,0.0
+wifi_unknown,Restaurant Attributes,One-hot encoded restaurant attribute: wifi_unknown,int64,0,0.0,0,0.0
+noise_average,Restaurant Attributes,One-hot encoded restaurant attribute: noise_average,int64,0,0.0,0,0.0
+noise_loud,Restaurant Attributes,One-hot encoded restaurant attribute: noise_loud,int64,0,0.0,0,0.0
+noise_quiet,Restaurant Attributes,One-hot encoded restaurant attribute: noise_quiet,int64,0,0.0,0,0.0
+noise_unknown,Restaurant Attributes,One-hot encoded restaurant attribute: noise_unknown,int64,0,0.0,0,0.0
+noise_very_loud,Restaurant Attributes,One-hot encoded restaurant attribute: noise_very_loud,int64,0,0.0,0,0.0
+category_american_new,Restaurant Categories,"1 if restaurant belongs to American (New), otherwise 0",int64,0,0.0,0,0.0
+category_american_traditional,Restaurant Categories,"1 if restaurant belongs to American (Traditional), otherwise 0",int64,0,0.0,0,0.0
+category_italian,Restaurant Categories,"1 if restaurant belongs to Italian, otherwise 0",int64,0,0.0,0,0.0
+category_chinese,Restaurant Categories,"1 if restaurant belongs to Chinese, otherwise 0",int64,0,0.0,0,0.0
+category_mexican,Restaurant Categories,"1 if restaurant belongs to Mexican, otherwise 0",int64,0,0.0,0,0.0
+category_japanese,Restaurant Categories,"1 if restaurant belongs to Japanese, otherwise 0",int64,0,0.0,0,0.0
+category_asian_fusion,Restaurant Categories,"1 if restaurant belongs to Asian Fusion, otherwise 0",int64,0,0.0,0,0.0
+category_mediterranean,Restaurant Categories,"1 if restaurant belongs to Mediterranean, otherwise 0",int64,0,0.0,0,0.0
+category_vietnamese,Restaurant Categories,"1 if restaurant belongs to Vietnamese, otherwise 0",int64,0,0.0,0,0.0
+category_indian,Restaurant Categories,"1 if restaurant belongs to Indian, otherwise 0",int64,0,0.0,0,0.0
+category_middle_eastern,Restaurant Categories,"1 if restaurant belongs to Middle Eastern, otherwise 0",int64,0,0.0,0,0.0
+category_thai,Restaurant Categories,"1 if restaurant belongs to Thai, otherwise 0",int64,0,0.0,0,0.0
+category_caribbean,Restaurant Categories,"1 if restaurant belongs to Caribbean, otherwise 0",int64,0,0.0,0,0.0
+category_vegetarian,Restaurant Categories,"1 if restaurant belongs to Vegetarian, otherwise 0",int64,0,0.0,0,0.0
+category_sandwiches,Restaurant Categories,"1 if restaurant belongs to Sandwiches, otherwise 0",int64,0,0.0,0,0.0
+category_pizza,Restaurant Categories,"1 if restaurant belongs to Pizza, otherwise 0",int64,0,0.0,0,0.0
+category_burgers,Restaurant Categories,"1 if restaurant belongs to Burgers, otherwise 0",int64,0,0.0,0,0.0
+category_seafood,Restaurant Categories,"1 if restaurant belongs to Seafood, otherwise 0",int64,0,0.0,0,0.0
+category_salad,Restaurant Categories,"1 if restaurant belongs to Salad, otherwise 0",int64,0,0.0,0,0.0
+category_chicken_wings,Restaurant Categories,"1 if restaurant belongs to Chicken Wings, otherwise 0",int64,0,0.0,0,0.0
+category_bakeries,Restaurant Categories,"1 if restaurant belongs to Bakeries, otherwise 0",int64,0,0.0,0,0.0
+category_desserts,Restaurant Categories,"1 if restaurant belongs to Desserts, otherwise 0",int64,0,0.0,0,0.0
+category_sushi_bars,Restaurant Categories,"1 if restaurant belongs to Sushi Bars, otherwise 0",int64,0,0.0,0,0.0
+category_cheesesteaks,Restaurant Categories,"1 if restaurant belongs to Cheesesteaks, otherwise 0",int64,0,0.0,0,0.0
+category_vegan,Restaurant Categories,"1 if restaurant belongs to Vegan, otherwise 0",int64,0,0.0,0,0.0
+category_barbeque,Restaurant Categories,"1 if restaurant belongs to Barbeque, otherwise 0",int64,0,0.0,0,0.0
+category_coffee_tea,Restaurant Categories,"1 if restaurant belongs to Coffee & Tea, otherwise 0",int64,0,0.0,0,0.0
+category_juice_bars_smoothies,Restaurant Categories,"1 if restaurant belongs to Juice Bars & Smoothies, otherwise 0",int64,0,0.0,0,0.0
+category_bars,Restaurant Categories,"1 if restaurant belongs to Bars, otherwise 0",int64,0,0.0,0,0.0
+category_breakfast_brunch,Restaurant Categories,"1 if restaurant belongs to Breakfast & Brunch, otherwise 0",int64,0,0.0,0,0.0
+category_fast_food,Restaurant Categories,"1 if restaurant belongs to Fast Food, otherwise 0",int64,0,0.0,0,0.0
+category_cafes,Restaurant Categories,"1 if restaurant belongs to Cafes, otherwise 0",int64,0,0.0,0,0.0
+category_delis,Restaurant Categories,"1 if restaurant belongs to Delis, otherwise 0",int64,0,0.0,0,0.0
+category_pubs,Restaurant Categories,"1 if restaurant belongs to Pubs, otherwise 0",int64,0,0.0,0,0.0
+category_cocktail_bars,Restaurant Categories,"1 if restaurant belongs to Cocktail Bars, otherwise 0",int64,0,0.0,0,0.0
+category_diners,Restaurant Categories,"1 if restaurant belongs to Diners, otherwise 0",int64,0,0.0,0,0.0
+category_food_trucks,Restaurant Categories,"1 if restaurant belongs to Food Trucks, otherwise 0",int64,0,0.0,0,0.0
+category_other,Restaurant Categories,"1 if none of the selected restaurant categories apply, otherwise 0",int64,0,0.0,0,0.0
+user_review_count,User Historical Features,Number of prior user reviews,int64,0,0.0,0,0.0
+user_avg_stars,User Historical Features,Average rating of prior user reviews,float64,0,0.0,0,0.0
+user_like_ratio,User Historical Features,Proportion of prior user reviews rated 4 or 5 stars,float64,0,0.0,0,0.0
+user_std_stars,User Historical Features,Sample standard deviation of prior user ratings,float64,0,0.0,0,0.0
+user_avg_price,User Historical Features,Average known price level of previously reviewed restaurants,float64,0,0.0,0,0.0
+restaurant_review_count,Restaurant Historical Features,Number of prior reviews received by the restaurant,int64,0,0.0,0,0.0
+restaurant_avg_stars,Restaurant Historical Features,Average rating of prior restaurant reviews,float64,2316,1.5048,261,0.7281
+restaurant_like_ratio,Restaurant Historical Features,Proportion of prior restaurant reviews rated 4 or 5 stars,float64,2316,1.5048,261,0.7281
+user_cuisine_review_count,User-Restaurant Interaction Features,Number of unique prior reviews sharing at least one selected category,int64,0,0.0,0,0.0
+user_cuisine_avg_stars,User-Restaurant Interaction Features,"Average rating of matching prior reviews, with overall user average as fallback",float64,0,0.0,0,0.0
+user_cuisine_like_ratio,User-Restaurant Interaction Features,"Like ratio of matching prior reviews, with overall user like ratio as fallback",float64,0,0.0,0,0.0
+cuisine_preference_missing,User-Restaurant Interaction Features,"1 if no matching category history exists, otherwise 0",int64,0,0.0,0,0.0
+price_difference,User-Restaurant Interaction Features,Absolute difference between restaurant price and historical user average price,float64,1370,0.8901,4733,13.2041
