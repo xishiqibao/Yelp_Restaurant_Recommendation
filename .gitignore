@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+# Local-only data/checkpoints: do not redistribute Yelp row-level records.
+archive/
+processed_data/
+**/processed_data/
+models/*.joblib
+*.jsonl
+*.parquet
+cache/
+runs/
+# results/results.json contains aggregate evidence/configuration, never row-level exports.

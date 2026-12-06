@@ -1,0 +1,398 @@
+{
+  "version": 2,
+  "research_backup": {
+    "path": "D:\\Code - VScode\\INDENG242\\Yelp_Classification_backup_20261205T152407Z",
+    "manifest_sha256": "8d8b280df8e74920d18352b082304e49b3e6b44f8a01a36d1cd02f040d00f11a"
+  },
+  "pre_cleanup_snapshot": {
+    "path": "D:\\Code - VScode\\INDENG242\\Yelp_Classification_backup_20261205T152407Z\\compact_snapshot_20261206T005957Z",
+    "manifest_sha256": "dae0b8e0f81350921d0176c180dd58ac3ea6e389560a1ae227ee358c77279d42",
+    "files": 67,
+    "bytes": 2683882
+  },
+  "git": {
+    "head": "dacb4eb6414cf9d5df1a0c3ff82bf512d641159b",
+    "refs": [
+      "dacb4eb6414cf9d5df1a0c3ff82bf512d641159b refs/heads/main",
+      "dacb4eb6414cf9d5df1a0c3ff82bf512d641159b refs/remotes/origin/HEAD",
+      "dacb4eb6414cf9d5df1a0c3ff82bf512d641159b refs/remotes/origin/main"
+    ]
+  },
+  "records": {
+    "data.configuration": {
+      "original_path": "data/dataset_config.json",
+      "original_sha256": "ba4cad3d09faaeb51a8633a2309c3dce7a5375b4f905dc6e4ab685bdef3cfecc",
+      "content_sha256": "a13039a9c25c8ee4aa859074312c9d351e379a3516f854b54e590ea571643359"
+    },
+    "data.feature_definitions": {
+      "original_path": "data/feature_definitions.csv",
+      "original_sha256": "e309307a5a797057348eef555f85e588c7640a7a4ae0d08544d7c2d29213fde1",
+      "content_sha256": "438f8494adeef3d8cbf6120166631a7164086bb932d9ad5d3fe37839fa36f994"
+    },
+    "baseline.results": {
+      "original_path": "results/baseline/results.json",
+      "original_sha256": "485858a9d361c74a71be17c31aa5e4ddecf6151db7039031adf89c0ede39dbab",
+      "content_sha256": "95486b1483de5d41ca9ead444c2f8cf5dab36561cf67de9375718f3bae2e71a1"
+    },
+    "baseline.data_audit": {
+      "original_path": "results/baseline/data_audit.json",
+      "original_sha256": "8c6ed3c108b3b10f912fb3eab17487b9a1f78f8de7e1f67bdb6d782d4e707480",
+      "content_sha256": "6d5fb57e6bfe927fc4d059969806a7dc8650b3975fe4bb81c008151eab1c428c"
+    },
+    "development.selection": {
+      "original_path": "results/development/selection.json",
+      "original_sha256": "472c3cd3f61a4700fc5f44e889d1b978f2fc0d15251d8d24202b9cc1a5aa079d",
+      "content_sha256": "990e08791d197286e9cf8f71f1be957dfa62e611586a1f9ea0930b34136881d1"
+    },
+    "classification.protocol": {
+      "original_path": "results/final/protocol.json",
+      "original_sha256": "1512c757f762514be5c7469852b09286d663a26f59a9562e93719591b0a99df9",
+      "content_sha256": "0ef61c8f8b8f0ab897a616c6e519fa36b00e806b6eca243593e7879a40096714"
+    },
+    "classification.protocol_seal": {
+      "original_path": "results/final/protocol_seal.json",
+      "original_sha256": "17432076ce77fb160b861c6bf15e8f5776f560b9b66cbc9b99ca71df9041095c",
+      "content_sha256": "740a888d5950e6a503003aaeaa47b775809684e3144921ab9b2cdb83013c083c"
+    },
+    "classification.model_seal": {
+      "original_path": "results/final/model_seal.json",
+      "original_sha256": "c663fe9f5f9733938aec3dff2c1b78fb24a82a8cb9173a706dfb954e166ba77c",
+      "content_sha256": "0cfe92bf48b25f7df6b24f43f5486625ccc4229454f9fbdef204258d4d83a11e"
+    },
+    "classification.fit": {
+      "original_path": "results/final/fit.json",
+      "original_sha256": "acbe7da75d75c4274556331363643e0d5eecbefca2905fe7dbf623816e968b7e",
+      "content_sha256": "e58aaecd085f8e4e2b3f54206ccdfeca397f0938b9ea340a589e5ce2ff4a0e3f"
+    },
+    "classification.results": {
+      "original_path": "results/final/results.json",
+      "original_sha256": "79f33569910a35ccddd13127b3d27583c22570ef7005659dc4aa8f2087a8b699",
+      "content_sha256": "df1872126eb216ccf426a159fea50f7e7ba688977cb7a08619dd3896d020dc14"
+    },
+    "classification.intervals": {
+      "original_path": "results/final/intervals.csv",
+      "original_sha256": "4adf6276fe103eebf8e4c60005370e643da056ac80bcce8b18e33671f4a92a06",
+      "content_sha256": "de68bcf36f12d0451fed407ae20f57abee7fb8429ad790c43eb9e3da701d8137"
+    },
+    "classification.paired_intervals": {
+      "original_path": "results/final/paired_intervals.csv",
+      "original_sha256": "f1ab541c164fafdc449d11d3d4cae89db80e1bd47526538d5c315e929d09309f",
+      "content_sha256": "49ff6f86a33037b79af273d1c30d1162357ccdcfea952063f849b362541b8fa3"
+    },
+    "classification.subgroups": {
+      "original_path": "results/final/subgroups.csv",
+      "original_sha256": "abe2e775252b5e90088159a2bbe23de0fc8f31395bcc9a524df2b9825e1a1cdf",
+      "content_sha256": "7ca35bb97b38fdb8270bf19024c12f8aac518785643595d02f7739c2202ed674"
+    },
+    "classification.subgroup_intervals": {
+      "original_path": "results/final/subgroup_intervals.csv",
+      "original_sha256": "602a389b2cdf2e4a663a2f9532305a47127a2a149e88eff75c2e2727161a2840",
+      "content_sha256": "1c66f340e0c517d57128949b4bbf5bc940c355a1551152d172a9e4127e543394"
+    },
+    "classification.test_access": {
+      "original_path": "results/final/test_access.json",
+      "original_sha256": "8baa2dddd51cddf23f973aca4187e8ea16dc995088fadf79b3258be98e8fc6d5",
+      "content_sha256": "70fdd239cacb29bcfc1b56121ba64f098a9477d420a224a1a6c94e76b3aa2ed7"
+    },
+    "recommendation.protocol": {
+      "original_path": "results/recommendation/protocol.json",
+      "original_sha256": "525c8b978bd62e215f0329dde6318936e825dbd4e99e0d16711238b49ea1b5f5",
+      "content_sha256": "766fb301bc77564c18e7453a2beca3e9fcc61af55056a45771ef7afd81aacc70"
+    },
+    "recommendation.replay_protocol": {
+      "original_path": "results/recommendation/replay_protocol.json",
+      "original_sha256": "78f82f578561e5742fa8c19a93a7c12e1ad4028a3a9e2d5ff75f58bd88d612e6",
+      "content_sha256": "1fd9a8b94f496a8d5610c1185d49a8ec1f3d31abe21f46052f41e45bb7581311"
+    },
+    "recommendation.results": {
+      "original_path": "results/recommendation/results.json",
+      "original_sha256": "3360b79e7a8bf1995d742d81e86f26899e94928372247fb5a4886f109f2ddf99",
+      "content_sha256": "123b620b234fdf8921c93b8170d9ff2db438a5fa398df3981c8b2c2af56acb61"
+    },
+    "recommendation.summary": {
+      "original_path": "results/recommendation/summary.csv",
+      "original_sha256": "92946788f8265a8cbbcb43bdc39e2f957310a5eb7c7b3b5c151afd087cd4d1bb",
+      "content_sha256": "3d1e0242e960abfbe1ab9f833c41ade9ce8e4b9b55866148585c358011e1671e"
+    },
+    "recommendation.monthly": {
+      "original_path": "results/recommendation/monthly.csv",
+      "original_sha256": "e3835a781c3238132b7551522589992c9f1835d36fc485a6117cf13834a188f9",
+      "content_sha256": "85214a07ed9cff931aebc8c4c4ced8b6573fd6247a96d5ac77942493eb29d547"
+    },
+    "recommendation.paired_intervals": {
+      "original_path": "results/recommendation/paired_intervals.csv",
+      "original_sha256": "69f0a3c86fe237e1d7e4b44a4ce6d326cf1767a8214a07524759bb6e790765dc",
+      "content_sha256": "b73c987fac83d8d694a52d83fc7604082638c22a85447fc6baebf8caf7eec2dc"
+    },
+    "recommendation.outcome_access": {
+      "original_path": "results/recommendation/outcome_access.json",
+      "original_sha256": "919d924509f51c68e3ae5fd5bd5663051c51a6bd514a7c9591cc5fe96889e867",
+      "content_sha256": "a5b4062e3f75d6100838b00eb897a26e6941de2523f24ad063f3461c74337347"
+    },
+    "verification.classification_reproduction": {
+      "original_path": "audit/classification_reproduction.json",
+      "original_sha256": "530c1c461cf49a70b2ebf00634817b2011244e07d26e16458b704b4cc1ee4fcd",
+      "content_sha256": "3f4e5a2db9298d34ed41bf45536aad853cdc580c871433fc09e0f00d22364749"
+    },
+    "verification.recommendation_review": {
+      "original_path": "audit/technical_review.json",
+      "original_sha256": "842b7ae46f97ff949dae683eb8cb3d82bf16e08ff166e18d664692dc65023d75",
+      "content_sha256": "68bed6d7ed595f207c8b3d6ec7a1c1d7f7eb3f272752c9d1c2fad27ea726bb6e"
+    },
+    "verification.numerical_equivalence": {
+      "original_path": "audit/numerical_equivalence.json",
+      "original_sha256": "09b1375756318e3c380a2b0093e827460801b6e5c1b4c8c3c517cf053821c02d",
+      "content_sha256": "116cfc1c60d26b3a879cfea710ef97c087b57714ddb51bf8992f4c36b59b891f"
+    }
+  },
+  "files": {
+    ".gitattributes": "37dfbeebd1dd5ee1c7bb9888fb96d1b0ce2be528876627d48dec8903d28684cb",
+    ".gitignore": "94d48e4ad2b763bd08b887adfcf8eda89a38e1080b0b2039b6a0c624cfcaabd5",
+    "docs/FROZEN_PROTOCOL.md": "8f45b42ed48e02d726f394b3ec754a48bd46f80619da21c5847af2ddac00455c",
+    "docs/REPORT.md": "09ef4e56b4076dfdfe242b33f42401a8bdd71c4c9374021b3c85420ad8105ce8",
+    "models/baseline.joblib": "e036412440dec36a02d8078238c135ae3036d26db495fa19401eade455461d09",
+    "models/final.joblib": "67f73422db2c9ecce24de51c0597f03e9815c352ad3e064df2172b84f996122a",
+    "notebooks/data_exploration.ipynb": "1fe40d19bd524708b7af37c9e77fe6c9353594b3a21c3bee151330e490553260",
+    "notebooks/data_preparation.ipynb": "dddd34ede1cd85748240efe0d647d1f19289562b5a63765edfa8ea1a232a5896",
+    "README.md": "f593f55e949ca1fd145a8f357cbde3f4e5c3bd16540b1f55c69103fe80fd4807",
+    "results/results.json": "500d8bd9dcd930f7aa99b7f84b0ead79c64e214c9857b7e4abc6132e11332d0d",
+    "src/__init__.py": "7b8e0cfe9e93f42d5e33001c201e798af41733bae2d8c784e6acaf4275ec34b8",
+    "src/evaluate.py": "a2ce0171df2abb37bb2b15535d5adc55b92f1449dc084f427fcecf1321b4b88d",
+    "src/features.py": "209f4f9cad0eea5480eb8f34912c9c3593357521089c3ef52d9296e86d741e95",
+    "src/gbdt.py": "9e2df255303b35f05c61d3a638c26f9cfcd0d9e34152ccff3538c41925e9e807",
+    "src/logistic_regression.py": "270d2bb6c2ef8b234c85a5dd458b6167e6fb18f1c2118802e7790a8bf34c4efa",
+    "src/models.py": "f691e7e14da124cb04db9b040b0217bca0c07cc87f1200f31c3dd0f941152cc4",
+    "src/prepare.py": "0b0a9a7f8af9cbf2fdf9f06007bfc6379ea1f172c3feb61e054a4706513c758b",
+    "src/project.py": "be85d18af5a07da91e4b71b477e0c7e90d3a180f433d5252bbc26ed1f0c9715d",
+    "src/recommend.py": "108be1c652f9ad83cb7d21e593775966b028f391a0cac786eb3a450de26b96e9",
+    "src/xgboost_model.py": "8e50833f1dde8264f41e526f2fca95ecfb11562f4049a962376ce3c2ef73844d",
+    "tests/test_pipeline.py": "e5cfdb28997d5c3012e37a8144d27ec35677ed8e6ba35a6c52dc3593b5dba388"
+  },
+  "cleanup": {
+    "removed_paths": [
+      "audit/classification_reproduction.json",
+      "audit/distribution.json",
+      "audit/numerical_equivalence.json",
+      "audit/provenance.json",
+      "audit/technical_review.json",
+      "audit_review.py",
+      "data/dataset_config.json",
+      "data/feature_definitions.csv",
+      "DATA_POLICY.md",
+      "docs/classification_protocol.md",
+      "docs/recommendation_protocol.md",
+      "docs/Team17_Yelp_Project_Proposal.pdf",
+      "figures/model_comparison.png",
+      "recommendation_evaluation.py",
+      "results/baseline/data_audit.json",
+      "results/baseline/metrics.csv",
+      "results/baseline/preprocessing.csv",
+      "results/baseline/results.json",
+      "results/development/diagnostics.json",
+      "results/development/metrics.csv",
+      "results/development/monthly.csv",
+      "results/development/official_baseline.json",
+      "results/development/paired_intervals.csv",
+      "results/development/protocol.json",
+      "results/development/results.json",
+      "results/development/selection.json",
+      "results/development/subgroups.csv",
+      "results/development/tuning.csv",
+      "results/final/completion.json",
+      "results/final/fit.json",
+      "results/final/intervals.csv",
+      "results/final/metrics.csv",
+      "results/final/model_seal.json",
+      "results/final/paired_intervals.csv",
+      "results/final/protocol.json",
+      "results/final/protocol_seal.json",
+      "results/final/results.json",
+      "results/final/subgroup_intervals.csv",
+      "results/final/subgroups.csv",
+      "results/final/test_access.json",
+      "results/recommendation/completion.json",
+      "results/recommendation/development.csv",
+      "results/recommendation/development.json",
+      "results/recommendation/monthly.csv",
+      "results/recommendation/outcome_access.json",
+      "results/recommendation/paired_intervals.csv",
+      "results/recommendation/protocol.json",
+      "results/recommendation/protocol_seal.json",
+      "results/recommendation/replay_protocol.json",
+      "results/recommendation/replay_protocol_seal.json",
+      "results/recommendation/results.json",
+      "results/recommendation/summary.csv",
+      "tests/test_pipeline.py"
+    ],
+    "notebooks_unchanged": true,
+    "checkpoints_unchanged": true,
+    "numerical_results_unchanged": true,
+    "no_fitting_or_tuning": true,
+    "history_rewritten": false
+  },
+  "verification": {
+    "no_fitting_or_tuning": true,
+    "no_test_outcomes_replayed": true,
+    "unchanged_numerical_functions": [
+      "models.py:chronological_split",
+      "models.py:calibration",
+      "models.py:metrics",
+      "models.py:describe",
+      "models.py:estimator",
+      "models.py:probability",
+      "models.py:fit_sigmoid",
+      "models.py:calibrate",
+      "models.py:weighted_draw_metrics",
+      "models.py:uncertainty",
+      "models.py:subgroup_scores",
+      "prepare.py:rebuild",
+      "prepare.py:validate_history",
+      "features.py:history_features",
+      "features.py:global_priors",
+      "features.py:engineer",
+      "recommend.py:catalog",
+      "recommend.py:read_events",
+      "recommend.py:snapshot_events",
+      "recommend.py:distance",
+      "recommend.py:score",
+      "recommend.py:categories",
+      "recommend.py:feasible",
+      "recommend.py:optimize",
+      "evaluate.py:hashed",
+      "evaluate.py:origins",
+      "evaluate.py:query",
+      "evaluate.py:summarize",
+      "evaluate.py:intervals"
+    ],
+    "synthetic_prediction_rows_per_model": 32,
+    "maximum_prediction_difference": {
+      "original_lr_refit": 0.0,
+      "enhanced_lr": 0.0,
+      "gbdt": 0.0,
+      "xgboost": 0.0,
+      "history_xgboost": 0.0
+    },
+    "csv_type_inference_matches_original": [
+      "data.feature_definitions",
+      "classification.intervals",
+      "classification.paired_intervals",
+      "classification.subgroups",
+      "classification.subgroup_intervals",
+      "recommendation.summary",
+      "recommendation.monthly",
+      "recommendation.paired_intervals"
+    ],
+    "synthetic_tests_passed": 12,
+    "all_25_record_payloads_match_original": true,
+    "distribution": {
+      "working_files": 22,
+      "files_above_50_MiB": 0,
+      "historical_blobs_above_100_MiB": 0,
+      "largest_historical_blob_bytes": 60398653,
+      "raw_or_row_level_exports_in_working_tree": false,
+      "checkpoints_git_ignored": true,
+      "published_refs_and_HEAD_unchanged": true,
+      "redistribution_permission_established": false
+    }
+  },
+  "model_organization": {
+    "no_fitting_or_tuning": true,
+    "no_outcomes_replayed": true,
+    "modules": [
+      "logistic_regression.py",
+      "gbdt.py",
+      "xgboost_model.py"
+    ],
+    "constructor_expressions_identical": true,
+    "constructor_parameters_identical": true,
+    "fixed_configurations_unchanged": true,
+    "unchanged_function_and_class_bodies": [
+      "models.py:chronological_split",
+      "models.py:calibration",
+      "models.py:metrics",
+      "models.py:describe",
+      "models.py:probability",
+      "models.py:fit_sigmoid",
+      "models.py:calibrate",
+      "models.py:fixed_models",
+      "models.py:weighted_draw_metrics",
+      "models.py:uncertainty",
+      "models.py:subgroup_scores",
+      "recommend.py:catalog",
+      "recommend.py:read_events",
+      "recommend.py:snapshot_events",
+      "recommend.py:Data",
+      "recommend.py:Snapshot",
+      "recommend.py:distance",
+      "recommend.py:score",
+      "recommend.py:categories",
+      "recommend.py:feasible",
+      "recommend.py:optimize",
+      "recommend.py:main"
+    ],
+    "synthetic_prediction_rows_per_variant": 32,
+    "maximum_prediction_difference": {
+      "official_frozen": 0.0,
+      "original_lr_refit": 0.0,
+      "enhanced_lr": 0.0,
+      "gbdt": 0.0,
+      "xgboost": 0.0,
+      "history_xgboost": 0.0
+    },
+    "preserved_files": [
+      ".gitattributes",
+      ".gitignore",
+      "evaluate.py",
+      "features.py",
+      "FROZEN_PROTOCOL.md",
+      "models/baseline.joblib",
+      "models/final.joblib",
+      "notebooks/data_exploration.ipynb",
+      "notebooks/data_preparation.ipynb",
+      "prepare.py",
+      "project.py",
+      "results.json",
+      "test_pipeline.py"
+    ]
+  },
+  "layout_reorganization": {
+    "relocations": {
+      "evaluate.py": "src/evaluate.py",
+      "features.py": "src/features.py",
+      "gbdt.py": "src/gbdt.py",
+      "logistic_regression.py": "src/logistic_regression.py",
+      "models.py": "src/models.py",
+      "prepare.py": "src/prepare.py",
+      "project.py": "src/project.py",
+      "recommend.py": "src/recommend.py",
+      "xgboost_model.py": "src/xgboost_model.py",
+      "test_pipeline.py": "tests/test_pipeline.py",
+      "REPORT.md": "docs/REPORT.md",
+      "FROZEN_PROTOCOL.md": "docs/FROZEN_PROTOCOL.md",
+      "results.json": "results/results.json"
+    },
+    "no_fitting_or_tuning": true,
+    "no_outcomes_replayed": true,
+    "unchanged_function_and_class_bodies_except_imports_and_paths": 60,
+    "checkpoints_loadable": true,
+    "preserved_content_sha256": {
+      "docs/REPORT.md": "09ef4e56b4076dfdfe242b33f42401a8bdd71c4c9374021b3c85420ad8105ce8",
+      "docs/FROZEN_PROTOCOL.md": "8f45b42ed48e02d726f394b3ec754a48bd46f80619da21c5847af2ddac00455c",
+      "results/results.json": "500d8bd9dcd930f7aa99b7f84b0ead79c64e214c9857b7e4abc6132e11332d0d",
+      "models/baseline.joblib": "e036412440dec36a02d8078238c135ae3036d26db495fa19401eade455461d09",
+      "models/final.joblib": "67f73422db2c9ecce24de51c0597f03e9815c352ad3e064df2172b84f996122a",
+      "notebooks/data_preparation.ipynb": "dddd34ede1cd85748240efe0d647d1f19289562b5a63765edfa8ea1a232a5896",
+      "notebooks/data_exploration.ipynb": "1fe40d19bd524708b7af37c9e77fe6c9353594b3a21c3bee151330e490553260"
+    },
+    "synthetic_prediction_rows_per_variant": 32,
+    "maximum_prediction_difference": {
+      "official_frozen": 0.0,
+      "original_lr_refit": 0.0,
+      "enhanced_lr": 0.0,
+      "gbdt": 0.0,
+      "xgboost": 0.0,
+      "history_xgboost": 0.0
+    },
+    "published_refs_and_HEAD_unchanged": true
+  }
+}

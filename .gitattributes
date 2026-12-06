@@ -1,0 +1,9 @@
+*.py text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
+# Frozen bytes must not be changed by automatic newline conversion.
+results/results.json -text
+MANIFEST.json -text
+models/** -text
+*.png binary
+*.pdf binary
